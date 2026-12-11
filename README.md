@@ -24,7 +24,7 @@
 
 <div align="center">
 
-<a href="https://gitee.com/Mr24/dengba-top10/blob/master/video/dengba_top10_20261211.mp4"><img src="./assets/cover.jpg" alt="登BA TOP 10 正片" width="100%"></a>
+<a href="https://mister24.github.io/dengba-top10/"><img src="./assets/cover.jpg" alt="登BA TOP 10 正片" width="100%"></a><br><br><a href="https://mister24.github.io/dengba-top10/"><b>▶ 在线观看完整网页版</b></a>
 
 </div>
 
@@ -49,7 +49,7 @@
 <span style="font-family:DIN Condensed,Impact,Arial Narrow,sans-serif;font-size:34px;color:#ccff3b;line-height:1">10</span>
 </td>
 <td>
-<a href="https://gitee.com/Mr24/dengba-top10/blob/master/video/dengba_top10_20261211.mp4"><img src="./assets/play_10.jpg" alt="ROOM TO SHOOT" width="100%"></a>
+<a href="https://mister24.github.io/dengba-top10/"><img src="./assets/play_10.jpg" alt="ROOM TO SHOOT" width="100%"></a>
 </td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <span style="font-family:DIN Condensed,Impact,Arial Narrow,sans-serif;font-size:34px;color:#ccff3b;line-height:1">09</span>
 </td>
 <td>
-<a href="https://gitee.com/Mr24/dengba-top10/blob/master/video/dengba_top10_20261211.mp4"><img src="./assets/play_09.jpg" alt="OVER THE CROWD" width="100%"></a>
+<a href="https://mister24.github.io/dengba-top10/"><img src="./assets/play_09.jpg" alt="OVER THE CROWD" width="100%"></a>
 </td>
 </tr>
 <tr>
@@ -86,7 +86,7 @@
 <span style="font-family:DIN Condensed,Impact,Arial Narrow,sans-serif;font-size:34px;color:#ccff3b;line-height:1">08</span>
 </td>
 <td>
-<a href="https://gitee.com/Mr24/dengba-top10/blob/master/video/dengba_top10_20261211.mp4"><img src="./assets/play_08.jpg" alt="TO THE RIM" width="100%"></a>
+<a href="https://mister24.github.io/dengba-top10/"><img src="./assets/play_08.jpg" alt="TO THE RIM" width="100%"></a>
 </td>
 </tr>
 <tr>
@@ -104,7 +104,7 @@
 <span style="font-family:DIN Condensed,Impact,Arial Narrow,sans-serif;font-size:34px;color:#ccff3b;line-height:1">07</span>
 </td>
 <td>
-<a href="https://gitee.com/Mr24/dengba-top10/blob/master/video/dengba_top10_20261211.mp4"><img src="./assets/play_07.jpg" alt="HAND UP" width="100%"></a>
+<a href="https://mister24.github.io/dengba-top10/"><img src="./assets/play_07.jpg" alt="HAND UP" width="100%"></a>
 </td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@
 <span style="font-family:DIN Condensed,Impact,Arial Narrow,sans-serif;font-size:34px;color:#ccff3b;line-height:1">06</span>
 </td>
 <td>
-<a href="https://gitee.com/Mr24/dengba-top10/blob/master/video/dengba_top10_20261211.mp4"><img src="./assets/play_06.jpg" alt="IN THE PAINT" width="100%"></a>
+<a href="https://mister24.github.io/dengba-top10/"><img src="./assets/play_06.jpg" alt="IN THE PAINT" width="100%"></a>
 </td>
 </tr>
 <tr>
@@ -141,7 +141,7 @@
 <span style="font-family:DIN Condensed,Impact,Arial Narrow,sans-serif;font-size:34px;color:#ccff3b;line-height:1">05</span>
 </td>
 <td>
-<a href="https://gitee.com/Mr24/dengba-top10/blob/master/video/dengba_top10_20261211.mp4"><img src="./assets/play_05.jpg" alt="HIGH RELEASE" width="100%"></a>
+<a href="https://mister24.github.io/dengba-top10/"><img src="./assets/play_05.jpg" alt="HIGH RELEASE" width="100%"></a>
 </td>
 </tr>
 <tr>
@@ -160,7 +160,7 @@
 <span style="font-family:DIN Condensed,Impact,Arial Narrow,sans-serif;font-size:34px;color:#ccff3b;line-height:1">04</span>
 </td>
 <td>
-<a href="https://gitee.com/Mr24/dengba-top10/blob/master/video/dengba_top10_20261211.mp4"><img src="./assets/play_04.jpg" alt="BASELINE RANGE" width="100%"></a>
+<a href="https://mister24.github.io/dengba-top10/"><img src="./assets/play_04.jpg" alt="BASELINE RANGE" width="100%"></a>
 </td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <span style="font-family:DIN Condensed,Impact,Arial Narrow,sans-serif;font-size:34px;color:#ccff3b;line-height:1">03</span>
 </td>
 <td>
-<a href="https://gitee.com/Mr24/dengba-top10/blob/master/video/dengba_top10_20261211.mp4"><img src="./assets/play_03.jpg" alt="LEANING AWAY" width="100%"></a>
+<a href="https://mister24.github.io/dengba-top10/"><img src="./assets/play_03.jpg" alt="LEANING AWAY" width="100%"></a>
 </td>
 </tr>
 <tr>
@@ -197,7 +197,7 @@
 <span style="font-family:DIN Condensed,Impact,Arial Narrow,sans-serif;font-size:34px;color:#ccff3b;line-height:1">02</span>
 </td>
 <td>
-<a href="https://gitee.com/Mr24/dengba-top10/blob/master/video/dengba_top10_20261211.mp4"><img src="./assets/play_02.jpg" alt="CATCH AND TURN" width="100%"></a>
+<a href="https://mister24.github.io/dengba-top10/"><img src="./assets/play_02.jpg" alt="CATCH AND TURN" width="100%"></a>
 </td>
 </tr>
 <tr>
@@ -215,7 +215,7 @@
 <span style="font-family:DIN Condensed,Impact,Arial Narrow,sans-serif;font-size:34px;color:#ccff3b;line-height:1">01</span>
 </td>
 <td>
-<a href="https://gitee.com/Mr24/dengba-top10/blob/master/video/dengba_top10_20261211.mp4"><img src="./assets/play_01.jpg" alt="THE TURNAROUND" width="100%"></a>
+<a href="https://mister24.github.io/dengba-top10/"><img src="./assets/play_01.jpg" alt="THE TURNAROUND" width="100%"></a>
 </td>
 </tr>
 <tr>
