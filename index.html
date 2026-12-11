@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登BA TOP 10 · 2026.12.11 十佳球集锦</title>
+<style>
+:root{
+  --bg:#08100c; --bg-2:#0d1a13; --panel:#10211a; --line:rgba(255,255,255,.10);
+  --lime:#ccff3b; --lime-dim:#9fd11f; --ink:#f3f7f2; --mute:#9fb0a6;
+  --cond:"DIN Condensed","Oswald","Bebas Neue","Arial Narrow","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+
+/* 顶部导航 */
+header{position:sticky;top:0;z-index:50;background:rgba(8,16,12,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:28px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--cond);font-size:26px;letter-spacing:.06em}
+.brand i{display:block;width:6px;height:26px;background:var(--lime)}
+.nav nav{display:flex;gap:26px;margin-left:auto;font-size:14px;color:var(--mute);letter-spacing:.08em}
+.nav nav a:hover{color:var(--lime)}
+.nav .tag{font-family:var(--cond);font-size:15px;letter-spacing:.12em;color:var(--lime);border:1px solid rgba(204,255,59,.4);padding:4px 10px}
+@media(max-width:720px){.nav nav{display:none}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:linear-gradient(100deg,rgba(8,16,12,.97) 0%,rgba(8,16,12,.90) 42%,rgba(8,16,12,.55) 100%),url(assets/hero.jpg) center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;pointer-events:none}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr 1.25fr;gap:44px;align-items:center;padding:64px 0 72px}
+.kicker{font-family:var(--cond);letter-spacing:.2em;font-size:16px;color:var(--mute);display:flex;align-items:center;gap:10px}
+.kicker b{display:inline-block;width:6px;height:16px;background:var(--lime)}
+h1{font-family:var(--cond);line-height:.86;margin:18px 0 6px;font-weight:700}
+h1 .cn{display:block;font-size:clamp(54px,7.2vw,104px);letter-spacing:.02em}
+h1 .en{display:block;font-size:clamp(76px,11vw,168px);color:var(--lime);letter-spacing:.01em}
+.lede{color:var(--mute);font-size:16px;max-width:46ch;margin:18px 0 26px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:#0a1409;font-weight:700;padding:13px 24px;font-size:15px;letter-spacing:.06em;transition:transform .15s,background .15s}
+.btn:hover{background:#dbff6b;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--lime);color:var(--lime);background:transparent}
+.stats{display:flex;gap:30px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}
+.stat b{display:block;font-family:var(--cond);font-size:34px;color:var(--ink);line-height:1}
+.stat span{font-size:12px;letter-spacing:.14em;color:var(--mute)}
+
+/* 播放器 */
+.player{position:relative;background:#000;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.player video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.player .bar{display:flex;align-items:center;gap:14px;padding:10px 14px;background:var(--panel);font-size:13px;color:var(--mute)}
+.player .now{font-family:var(--cond);font-size:18px;color:var(--lime);letter-spacing:.06em}
+.player .time{margin-left:auto;font-family:var(--cond);font-size:16px;letter-spacing:.06em}
+@media(max-width:980px){.hero-in{grid-template-columns:1fr;padding:40px 0 48px}}
+
+/* 通用分区 */
+section{padding:72px 0}
+.sec-head{display:flex;align-items:flex-end;gap:18px;margin-bottom:28px;border-bottom:1px solid var(--line);padding-bottom:16px}
+.sec-head h2{font-family:var(--cond);font-size:44px;line-height:1;letter-spacing:.03em}
+.sec-head h2 em{font-style:normal;color:var(--lime)}
+.sec-head p{color:var(--mute);font-size:14px;margin-left:auto;text-align:right}
+
+/* 十佳球榜单 */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{position:relative;display:grid;grid-template-columns:96px 1fr;background:var(--panel);border:1px solid var(--line);cursor:pointer;transition:border-color .18s,transform .18s,background .18s;overflow:hidden}
+.card:hover{transform:translateY(-2px);border-color:rgba(204,255,59,.55)}
+.card.active{border-color:var(--lime);background:#152a1f}
+.card .rank{position:relative;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#173024,#0c1a13);border-right:1px solid var(--line)}
+.card .rank span{font-family:var(--cond);font-size:58px;line-height:1;color:var(--lime)}
+.card.top1 .rank span{color:#fff}
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000}
+.card .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.04)}
+.card .meta{padding:12px 16px 14px;display:flex;flex-direction:column;gap:2px}
+.card .en{font-family:var(--cond);font-size:24px;letter-spacing:.04em;line-height:1.1}
+.card .cn{font-size:14px;color:var(--mute)}
+.card .ts{position:absolute;right:10px;bottom:8px;font-family:var(--cond);font-size:14px;letter-spacing:.08em;background:rgba(8,16,12,.82);border:1px solid var(--line);padding:2px 8px;color:var(--lime)}
+.card .play{position:absolute;left:12px;bottom:10px;width:34px;height:34px;border-radius:50%;background:rgba(8,16,12,.78);border:1px solid rgba(204,255,59,.6);display:grid;place-items:center;opacity:0;transition:opacity .18s}
+.card:hover .play,.card.active .play{opacity:1}
+.card .play svg{width:14px;height:14px;fill:var(--lime)}
+
+/* 制作说明 */
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:900px){.feat{grid-template-columns:repeat(2,1fr)}}
+.feat div{background:var(--panel);border:1px solid var(--line);padding:22px}
+.feat b{display:block;font-family:var(--cond);font-size:22px;letter-spacing:.05em;margin-bottom:6px}
+.feat b i{font-style:normal;color:var(--lime);margin-right:8px}
+.feat p{font-size:14px;color:var(--mute)}
+
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--mute);font-size:13px}
+footer .row{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+footer .brand{font-size:20px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><i></i>DENG B-A</a>
+    <span class="tag">GAME FILM / 2026.12.11</span>
+    <nav>
+      <a href="#top10">十佳球</a>
+      <a href="#film">制作说明</a>
+      <a href="video/dengba_top10_20261211.mp4" target="_blank" rel="noopener">原片</a>
+    </nav>
+  </div>
+</header>
+
+<div id="top" class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <div class="kicker"><b></b>DENG B-A · GAME FILM · 2026.12.11</div>
+      <h1><span class="cn">登BA</span><span class="en">TOP 10</span></h1>
+      <p class="lede">本期十佳球：十个进球，从底角到弧顶，每一球都是先看实时全景，再切篮下近景 0.5 倍慢放。中英双语字幕，英文原声解说。</p>
+      <div class="cta">
+        <a class="btn" href="#player" id="btnPlay">▶ 播放正片</a>
+        <a class="btn ghost" href="#top10">查看榜单</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>10</b><span>进球</span></div>
+        <div class="stat"><b>2</b><span>机位</span></div>
+        <div class="stat"><b>1:48</b><span>时长</span></div>
+        <div class="stat"><b>1080P</b><span>画质</span></div>
+      </div>
+    </div>
+
+    <div class="player" id="player">
+      <video id="video" controls preload="metadata" poster="assets/cover.jpg" playsinline>
+        <source src="video/dengba_top10_20261211.mp4" type="video/mp4">
+        你的浏览器不支持 HTML5 视频。
+      </video>
+      <div class="bar">
+        <span class="now" id="now">TOP 10 · 正片</span>
+        <span class="time" id="clock">0:00 / 1:48</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="top10">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>本期 <em>TOP 10</em></h2>
+      <p>点击任意一球，直接跳到该球开始播放</p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="film" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>这支片子怎么做的</h2>
+      <p>两台固定机位 · 音频互相关对齐 · 逐球人工校准</p>
+    </div>
+    <div class="feat">
+      <div><b><i>01</i>双机位</b><p>全场远景看战术走位，篮下近景看手上细节，一球两个视角。</p></div>
+      <div><b><i>02</i>慢放回放</b><p>每球先 5 秒实时，再切近景 0.5 倍慢放，把出手瞬间放慢看。</p></div>
+      <div><b><i>03</i>双语字幕</b><p>解说词只写画面里能确认的内容，中英对照。</p></div>
+      <div><b><i>04</i>逐球校准</b><p>两机位时间对齐后，用篮筐特写逐球核对，保证慢放的是同一球。</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap row">
+    <span class="brand"><i></i>DENG B-A</span>
+    <span>登BA TOP 10 · 2026.12.11 · 1080P / 30fps</span>
+    <span style="margin-left:auto">视频与页面均为本机渲染生成</span>
+  </div>
+</footer>
+
+<script>
+const PLAYS = [
+  {rank:10, start:4,  en:"ROOM TO SHOOT",  cn:"接球，起跳，稳稳命中"},
+  {rank:9,  start:14, en:"OVER THE CROWD", cn:"红衣直闯人群，越过封盖打进"},
+  {rank:8,  start:24, en:"TO THE RIM",     cn:"突破绕出空当，直奔篮筐"},
+  {rank:7,  start:34, en:"HAND UP",        cn:"防守贴脸，迎着封盖颠投命中"},
+  {rank:6,  start:44, en:"IN THE PAINT",   cn:"禁区双人夹击，从缝隙送进"},
+  {rank:5,  start:54, en:"HIGH RELEASE",   cn:"侧翼起手，高点出手命中"},
+  {rank:4,  start:64, en:"BASELINE RANGE", cn:"底线深处接球，迎着手投进"},
+  {rank:3,  start:74, en:"LEANING AWAY",   cn:"白衣上抢，后仰跳投命中"},
+  {rank:2,  start:84, en:"CATCH AND TURN", cn:"高球接稳，转身出手"},
+  {rank:1,  start:94, en:"THE TURNAROUND", cn:"背身持球，转身的后仰绝杀"}
+];
+
+const video = document.getElementById('video');
+const grid  = document.getElementById('grid');
+const now   = document.getElementById('now');
+const clock = document.getElementById('clock');
+
+const fmt = s => Math.floor(s/60) + ':' + String(Math.floor(s%60)).padStart(2,'0');
+
+grid.innerHTML = PLAYS.map(p => `
+  <article class="card${p.rank===1?' top1':''}" data-rank="${p.rank}" data-start="${p.start}">
+    <div class="rank"><span>${String(p.rank).padStart(2,'0')}</span></div>
+    <div>
+      <div class="thumb">
+        <img loading="lazy" src="assets/play_${String(p.rank).padStart(2,'0')}.jpg" alt="第 ${p.rank} 球 ${p.en}">
+        <div class="play"><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg></div>
+        <span class="ts">${fmt(p.start)}</span>
+      </div>
+      <div class="meta">
+        <div class="en">${p.en}</div>
+        <div class="cn">${p.cn}</div>
+      </div>
+    </div>
+  </article>`).join('');
+
+function currentPlay(t){
+  let cur = null;
+  for (const p of PLAYS) if (t >= p.start - 0.15) cur = p;
+  return cur;
+}
+
+function highlight(rank){
+  document.querySelectorAll('.card').forEach(c => c.classList.toggle('active', Number(c.dataset.rank) === rank));
+}
+
+grid.addEventListener('click', e => {
+  const card = e.target.closest('.card');
+  if (!card) return;
+  video.currentTime = Number(card.dataset.start) + 0.05;
+  video.play();
+  document.getElementById('player').scrollIntoView({behavior:'smooth', block:'center'});
+});
+
+video.addEventListener('timeupdate', () => {
+  const p = currentPlay(video.currentTime);
+  clock.textContent = fmt(video.currentTime) + ' / ' + fmt(video.duration || 108);
+  if (p) { now.textContent = 'NO.' + String(p.rank).padStart(2,'0') + ' · ' + p.en; highlight(p.rank); }
+  else { now.textContent = 'TOP 10 · 正片'; highlight(-1); }
+});
+
+video.addEventListener('loadedmetadata', () => {
+  clock.textContent = '0:00 / ' + fmt(video.duration);
+});
+
+document.getElementById('btnPlay').addEventListener('click', e => {
+  e.preventDefault();
+  document.getElementById('player').scrollIntoView({behavior:'smooth', block:'center'});
+  video.play();
+});
+</script>
+</body>
+</html>
